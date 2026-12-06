@@ -1,0 +1,49 @@
+
+--- Weekly Study Time Tracker ---
+1. Add a session
+2. View saved sessions
+3. Show summary
+4. Display charts
+5. Exit
+Enter choice:  day     subject  minutes
+   1      Python       45
+   1 Mathematics       30
+   2 Electronics       40
+   2      Python       60
+   3 Mathematics       50
+   3      Python       35
+   4 Electronics       45
+   4 Mathematics       25
+   5      Python       75
+   5 Electronics       50
+
+--- Weekly Study Time Tracker ---
+1. Add a session
+2. View saved sessions
+3. Show summary
+4. Display charts
+5. Exit
+Enter choice: Total study time: 455 minutes
+Average minutes per session: 45.50
+Longest session: 75 minutes
+
+Minutes by subject:
+subject
+Electronics    135
+Mathematics    105
+Python         215
+
+Minutes by day:
+Monday: 75
+Tuesday: 100
+Wednesday: 85
+Thursday: 70
+Friday: 125
+
+--- Weekly Study Time Tracker ---
+1. Add a session
+2. View saved sessions
+3. Show summary
+4. Display charts
+5. Exit
+Enter choice: Goodbye!

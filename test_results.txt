@@ -1,0 +1,17 @@
+TEST 1 - Valid entry
+Input: choice 1, day 1, Python, 45
+Actual: Session saved successfully.
+Verification: CSV contains 1,Python,45; record visible on restart.
+Result: PASS
+
+TEST 2 - Invalid minutes
+Input: choice 1, day 2, Python, -10
+Actual: Invalid entry. Use day 1-7, a subject and positive whole minutes.
+Verification: CSV unchanged.
+Result: PASS
+
+TEST 3 - Missing CSV
+Input: choice 2 with no CSV file
+Actual: Study log file not found. Add a session first.
+Verification: Program continues to menu.
+Result: PASS
